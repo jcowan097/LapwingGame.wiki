@@ -1,4 +1,4 @@
-* [Home](https://github.com/jcowan097/LapwingGame/wiki)<br>
+* [Home](https://github.com/jcowan097/LapwingGame/wiki)
 * [Controls](https://github.com/jcowan097/LapwingGame/wiki/Controls)
   * [Walking/Running](https://github.com/jcowan097/LapwingGame/wiki/Walking-Running-Controls)
   * [Flying](https://github.com/jcowan097/LapwingGame/wiki/Flying)
