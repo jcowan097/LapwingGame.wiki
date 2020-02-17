@@ -19,6 +19,8 @@ When this transition occurs the running velocity needs to be set. While both fli
 
 Further if the player is flying at less than the maximum walking speed, the characters speed will be set to zero on landing. This allows for short hops of flight for more precise platforming at low speeds. 
 
+Finally, on impact with the ground, the characters pitch and roll are set to zero, and flight specific variables are set to false. 
+
 ## Pitch and Yaw (Left Stick)
 
 Pitch and yaw work as expected. pushing in a direction rotates the character in that direction scaled by the intensity of the sticks direction. 
