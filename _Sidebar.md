@@ -2,4 +2,5 @@
 * [Controls](https://github.com/jcowan097/LapwingGame/wiki/Controls)
   * [Walking/Running](https://github.com/jcowan097/LapwingGame/wiki/Walking-Running-Controls)
   * [Flying](https://github.com/jcowan097/LapwingGame/wiki/Flying)
+    * [Speed Logic](https://github.com/jcowan097/LapwingGame/wiki/Flight-Speed-Logic)
 * [Model](https://github.com/jcowan097/LapwingGame/wiki/Lapwing-Model)
