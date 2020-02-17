@@ -17,3 +17,10 @@ Pitch and yaw work as expected. pushing in a direction rotates the character in 
 Flapping provides a brief change of velocity normal to the player characters current facing. The player must wait for the flapping animation to end before they can flap again. 
 
 ![](https://raw.githubusercontent.com/jcowan097/LapwingGame/master/Screenshots/BluePrints/Flap.png)
+
+Note that the flap velocity uses a timeline to control the changes. This allows for a smoother look and feel. 
+
+## Dash (Left Face Button)
+While holding the Dash button the player character dashes forward in the air, with a backward push of its wings. while this button is held, the character's wings are not unfolded, and so the character will fall slightly while the dash is held.
+![](https://raw.githubusercontent.com/jcowan097/LapwingGame/master/Screenshots/BluePrints/Air_Dash.png)
+If this button is held for more than 1 second the player begins to dive. Diving logic is not yet fully implemented, but the idea is that the character will begin to fall faster than normal by diving through the air. 
