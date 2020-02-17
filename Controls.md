@@ -1,4 +1,4 @@
-## Walking/Running
+## [Walking/Running](https://github.com/jcowan097/LapwingGame/wiki/Walking-Running-Controls)
 **Left Stick** : Move
 
 **Right Stick** : Camera controls 
@@ -12,7 +12,7 @@
 **Left Trigger** : Decelerate
 
 
-## Flying
+## [Flying](https://github.com/jcowan097/LapwingGame/wiki/Flying)
 **Left Stick Horizontal** : Yaw control
 
 **Left Stick Vertical** : Pitch control
