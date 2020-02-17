@@ -7,6 +7,18 @@ On entering the flight movement mode,  the current forward speed is taken into a
 
 ![](https://raw.githubusercontent.com/jcowan097/LapwingGame/master/Screenshots/BluePrints/Enter_Flight.png)
 
+## Exit Flight
+
+Exiting flight and returning to a running or walking state is caused by coming into contact (having a distance of less than 1) from a floor.
+
+![](https://raw.githubusercontent.com/jcowan097/LapwingGame/master/Screenshots/BluePrints/Exit_Flight_1.png)
+
+When this transition occurs the running velocity needs to be set. While both flight and running velocities, both work on the same acceleration curves, this on its own does not account for the z dimension to flight velocity. So the horizontal (XY) element of velocity is all that's carried forward. So if the player flys straight into the ground, they will lose all speed, but if they smoothly glide into the ground traveling at a pitch close to 0 relative to the ground, most of their speed will be carried forward. 
+
+![](https://raw.githubusercontent.com/jcowan097/LapwingGame/master/Screenshots/BluePrints/Exit_Flight_2.png)
+
+Further if the player is flying at less than the maximum walking speed, the characters speed will be set to zero on landing. This allows for short hops of flight for more precise platforming at low speeds. 
+
 ## Pitch and Yaw (Left Stick)
 
 Pitch and yaw work as expected. pushing in a direction rotates the character in that direction scaled by the intensity of the sticks direction. 
@@ -22,5 +34,12 @@ Note that the flap velocity uses a timeline to control the changes. This allows 
 
 ## Dash (Left Face Button)
 While holding the Dash button the player character dashes forward in the air, with a backward push of its wings. while this button is held, the character's wings are not unfolded, and so the character will fall slightly while the dash is held.
+
 ![](https://raw.githubusercontent.com/jcowan097/LapwingGame/master/Screenshots/BluePrints/Air_Dash.png)
+
 If this button is held for more than 1 second the player begins to dive. Diving logic is not yet fully implemented, but the idea is that the character will begin to fall faster than normal by diving through the air. 
+
+## Rolling (Left Bumper and Right Bumper)
+By holding the left or right bumper the character rolls while flying. 
+
+![](https://raw.githubusercontent.com/jcowan097/LapwingGame/master/Screenshots/BluePrints/Roll_Control.png)
