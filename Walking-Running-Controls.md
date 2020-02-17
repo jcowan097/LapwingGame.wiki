@@ -9,8 +9,10 @@ The rotation rate is set to 1080 while walking to allow for quick change of dire
 
 ## Jumping (Bottom Face Button)
 
-While walking or running when the jump button is pressed, the player character will jump off the ground using the built in "Jump" function in UE4. However due to the default jump having a 'floaty' quality I utilize a timeline. The timelines returned value will scale gravity on the character giving me a more satisfying and customizable jump arc.
-
+While walking or running when the jump button is pressed, the player character will jump off the ground using the built in "Jump" function in UE4. 
 ![](https://raw.githubusercontent.com/jcowan097/LapwingGame/master/Screenshots/BluePrints/Jump.png) 
+However due to the default jump having a 'floaty' quality I utilize a timeline. The timelines returned value will scale gravity on the character giving me a more satisfying and customizable jump arc.
+
+![](https://raw.githubusercontent.com/jcowan097/LapwingGame/master/Screenshots/BluePrints/timelines/Jump_Gravity.png)
 
 On Releasing the jump button the timelines play rate is set to 3. This allows for holding the button to have a longer jump.
