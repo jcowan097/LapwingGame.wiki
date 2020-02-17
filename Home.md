@@ -1,3 +1,5 @@
+This Wiki is a work in progress
+
 # Purpose
 Lapwing is an experiment and exercise in learning Unreal Engine and familiarizing myself with blueprint programming. 
 # Inception
